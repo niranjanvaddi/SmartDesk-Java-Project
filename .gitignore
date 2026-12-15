@@ -1,0 +1,7 @@
+db.properties
+*.class
+*.java.txt
+DBConnection_backup.txt
+.idea/
+.vscode/
+target/
